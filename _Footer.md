@@ -1,1 +1,1 @@
-[egg salad](https://swi963.github.io/portfolio/)
+[egg salad](https://swi963.github.io/about/)
